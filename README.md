@@ -1,5 +1,14 @@
 # 🚀 My Project Showcase & Works
 
+### 📊 Scalable Golang API
+Golang app for production
+
+*   **⚡ Tech Stack:** `Go >=v1.26` • `Chi Router`
+*   **🔗 Project Anchors:** 
+    [Repo](https://gitlab.com/maheshtest87/ecom_backend2)
+
+---
+
 ### 📊 Ecommerce Backend
 Node.js backend built using Nest.js, TypeScript, Postgres, Valkey and ImageKit.
 
